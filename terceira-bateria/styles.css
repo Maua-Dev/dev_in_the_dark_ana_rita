@@ -12,3 +12,54 @@
   --purple: #a10aa4;
   --blue: #021f59;
 }
+
+.lula{
+  justify-content: left;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  top: auto;
+}
+
+.bicho{
+  justify-content: right;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  top: auto;
+}
+
+.vs{
+  width: 50px;
+  height: 50px;
+  justify-content: center;
+  display: flex;
+  align-self: center;
+}
+
+.bola-rosa{
+  background-color: #a10aa4;
+  width: 100px;
+  height: 100px;
+  align-self: baseline;
+  color:black;
+  border-radius: 50%;
+  text-align: center;
+  justify-content: baseline;
+  align-items: left;
+  display: flex;
+}
+
+.bola-cinza{
+  background-color:#021f59;
+  width: 100px;
+  height: 100px;
+  align-self: baseline;
+  color:white;
+  border-radius: 50%;
+  text-align: center;
+  justify-content: baseline;
+  align-items: right;
+  display: flex;
+}
+
