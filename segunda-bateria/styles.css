@@ -12,3 +12,39 @@
   --red: #bf2626;
   --blue: #021f59;
 }
+
+.bola-vermelha{
+  background-color: #bf2626;
+  border-radius: 30px;
+  display: contents;
+  align-self: left;
+  left: inherit;
+  align-items: center;
+  image-rendering: auto;
+}
+
+.bola-azul{
+  background-color: #021f59;
+  border-radius: 30px;
+  display: contents;
+  align-self: right;
+  right: auto;
+  align-items: center;
+  image-rendering: auto;
+}
+
+.back{
+  color: black;
+  align-self: baseline;
+  background-color: #ffffff;
+}
+
+.front{
+  color: black;
+  align-self: baseline;
+  background-color: #ffffff;
+}
+
+.tudo{
+  background-color:aliceblue;
+}
