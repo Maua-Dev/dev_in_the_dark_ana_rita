@@ -13,3 +13,25 @@
   --yellow: #ffdf00;
   --blue: #002776;
 }
+
+h1{
+  color: #009c3b;
+  align-self: auto;
+  width: fit-content;
+
+}
+
+h2{
+  color: #ffdf00;
+  align-self: center;
+  width: fit-content;
+}
+
+h3{
+  color: #002776;
+  align-self: baseline;
+  width: fit-content;
+  image-orientation: from-image;
+
+}
+
